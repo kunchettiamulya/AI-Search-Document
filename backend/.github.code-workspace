@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../../../FRVS/.github"
+		},
+		{
+			"path": "../../../FRVS/.vscode"
+		},
+		{
+			"path": "../../../FRVS/ai-services"
+		},
+		{
+			"path": "../../../FRVS/backend"
+		},
+		{
+			"path": "../../../FRVS/frontend"
+		}
+	],
+	"settings": {
+		"java.compile.nullAnalysis.mode": "automatic"
+	}
+}
